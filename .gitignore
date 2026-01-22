@@ -1,2 +1,14 @@
 Pods
 Podfile.lock
+
+# Build outputs
+build/
+*.xcarchive
+
+# macOS
+.DS_Store
+
+# Xcode
+*.xcuserstate
+*.xcuserdatad
+DerivedData/
